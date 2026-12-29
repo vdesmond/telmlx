@@ -1,4 +1,7 @@
-# telmlx
+<div align="center">
+  <img src="docs/banner.png" width="800" alt="telmlx">
+  <p><em>Ask questions of the 3GPP specs, entirely on a Mac.</em></p>
+</div>
 
 telmlx is a local retrieval augmented generation stack intended for helping through dense 3GPP and other telecom related documents. It is designed to run entirely on an Apple silicon Mac using `mlx_lm`. It is a proof of concept.
 
